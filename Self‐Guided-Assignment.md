@@ -21,7 +21,7 @@ To gain hands-on experience with data preprocessing, perform numerical and class
      - Normalizing or scaling numerical data if appropriate
      - Creating or removing features based on initial observations and analysis needs.
 
-3. **Numerical Analysis:**
+3. **Numerical / Categorical Analysis:**
    - Perform at least **one regression analysis** (e.g., linear, multiple, or logistic) to explore relationships between variables.
    - Conduct a **Chi-square test** to examine associations between categorical variables.
      - Provide context in your report: Explain why each technique was chosen and what specific insights were gained from each analysis.
