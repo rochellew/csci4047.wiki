@@ -12,6 +12,8 @@ To gain hands-on experience with data preprocessing, perform numerical and class
      - [data.gov](https://www.data.gov/)
      - World Bank or UN databases
    - Ensure the dataset is reputable, and you understand its context.
+> [!Note]
+> If you have questions about your dataset, let me know EARLY, and I can tell you whether or not it will work. 
 
 2. **Data Preprocessing:**
    - Conduct **initial exploration**: Identify missing values, outliers, and data types.
@@ -55,9 +57,9 @@ To gain hands-on experience with data preprocessing, perform numerical and class
 |Code and Data|10%|Completeness, organizaton, and functionality of the code.|
 
 ## Submission
-* **Due Date:** 11/03/2024 by 11:59 PM.
+* **Due Date:** 11/07/2025 by 11:59 PM.
 * Submit the following items:
   * **Code**: either `.ipynb` file or `.py` file(s) for both preprocessing and analysis.
   * **Dataset**: either `.csv` file or `.db` file if you use a database.
-  * **Report**: formal report as a `.pdf` file.
+  * **Report**: formal report as a `.pdf` or `.docx` file.
 
